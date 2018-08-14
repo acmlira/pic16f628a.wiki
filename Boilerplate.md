@@ -57,4 +57,4 @@ Basically we point unconditional deviation addresses for interrupts or reset. Ne
     retfie	
 
 ## That's it
-Go back to [Home](https://github.com/acmlira/pic16f628a/wiki/Wiki)
+That way any other project should follow what was exposed. Go back to [Home](https://github.com/acmlira/pic16f628a/wiki/Wiki)
