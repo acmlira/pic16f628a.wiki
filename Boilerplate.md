@@ -8,7 +8,7 @@ This section is optional, but it depends on your IDE. In MPLAB, for example, the
     #include		<p16f628a.inc>
 	__config		_XT_OSC & _WDT_OFF & _PWRTE_ON & _MCLRE_ON & _BOREN_OFF & _LVP_OFF & _CPD_OFF & _CP_OFF
 
-The *__config* statement influences the rest of the code, this mnemonic configuration contained in *p16f628a.inc* disables R7, R6, and R5:
+The *__config* statement influences the rest of the code, this mnemonic configuration contained in *[p16f628a.inc](https://github.com/acmlira/pic16f628a/blob/master/p16f628a.inc)* disables R7, R6, and R5:
 - R7 e R6: input of Crystal
 - R5: input of MCLR (Reset)
 
