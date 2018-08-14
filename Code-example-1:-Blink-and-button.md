@@ -1,5 +1,3 @@
-# Code example 1: Blink and button
-
 ![alt text][1.1]
 
 [1.1]: https://imgur.com/nVndIrt.png
