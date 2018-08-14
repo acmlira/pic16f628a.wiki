@@ -1,5 +1,3 @@
-# Code example 2: Two blink to be button
-
 ![alt text][1.1]
 
 [1.1]: https://imgur.com/XwIlEfy.png
