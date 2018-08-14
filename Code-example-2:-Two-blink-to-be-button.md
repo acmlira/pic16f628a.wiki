@@ -12,9 +12,11 @@ Basically:
 
 [1.2]: https://imgur.com/4J21QOs.png
 
+The push button works like a **stop/start**. Timers don't save the context.
+
 ## What we need?
 
-We will need two peripherals:
+We will need three peripherals:
  1. Timer 0 interruption
  2. Timer 1 interruption
  3. External interruption
