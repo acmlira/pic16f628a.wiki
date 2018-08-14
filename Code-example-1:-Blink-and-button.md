@@ -16,7 +16,7 @@ We will need two peripherals:
  1. Timer 0 interruption
  2. External interruption
 
-## Code Implementation Highlights
+## Code implementation (HIGHLIGHTS)
 
 Work in progress...
 
