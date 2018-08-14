@@ -32,24 +32,24 @@ Creates mnemonics to switch between banks (Change To Bank X):
 
 Basically we point unconditional deviation addresses for interrupts or reset. Next we use the context saving routines available in the component *datasheet*
 
-    org			H'0000'
+    org                 H'0000'
     goto		Start
     
-    org			H'0004'												
+    org                 H'0004'												
     movwf   	        W_TEMP 
-    swapf 		STATUS,W 
+    swapf               STATUS,W 
     ctb0
-    movwf 		STATUS_TEMP
+    movwf               STATUS_TEMP
     
 	  ... Routines ...		
 	    				
-    swapf		STATUS_TEMP, W
-    movwf		STATUS
-    swapf		W_TEMP, F
-    swapf		W_TEMP, W
+    swapf               STATUS_TEMP, W
+    movwf               STATUS
+    swapf               W_TEMP, F
+    swapf               W_TEMP, W
     
     retfie	
 
 ## That's it
 
-Go back to [Wiki](https://github.com/acmlira/pic16f628a/wiki/Wiki)
+Go back to [Home](https://github.com/acmlira/pic16f628a/wiki/Wiki)
