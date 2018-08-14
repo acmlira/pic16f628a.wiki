@@ -10,7 +10,11 @@ Basically:
 
 [1.2]: https://imgur.com/4J21QOs.png
 
-The push button works like a **stop/start**. Timers don't save the context.
+The push button works like a **stop/start**. Timers don't save the context. Requirements:
+
+ - Blue signal: 0.5 *Hz*
+ - Red signal: 0.25 *Hz*
+ - Anti-bouncing routine
 
 ## What we need?
 
