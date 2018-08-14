@@ -33,10 +33,10 @@ Creates mnemonics to switch between banks (Change To Bank X):
 Basically we point unconditional deviation addresses for interrupts or reset. Next we use the context saving routines available in the component *datasheet*
 
     org                 H'0000'
-    goto		Start
+    goto                Start
     
     org                 H'0004'												
-    movwf   	        W_TEMP 
+    movwf               W_TEMP 
     swapf               STATUS,W 
     ctb0
     movwf               STATUS_TEMP
