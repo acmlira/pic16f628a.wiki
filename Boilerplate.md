@@ -19,6 +19,8 @@ Creates mnemonics to switch between banks (Change To Bank X):
        #define		ctb0	bcf		STATUS, RP0
        #define		ctb1	bsf		STATUS, RP0
 
+[Imgur](https://i.imgur.com/dgXCaJz.png)
+
  Memory allocation for variables:
 
      cblock	H'000C'
@@ -51,5 +53,4 @@ Basically we point unconditional deviation addresses for interrupts or reset. Ne
     retfie	
 
 ## That's it
-
 Go back to [Home](https://github.com/acmlira/pic16f628a/wiki/Wiki)
