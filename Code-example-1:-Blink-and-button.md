@@ -12,8 +12,7 @@ Basically:
 
 Requirements:
 
- - Blue signal: 0.5 *Hz*
- - Red signal: 0.25 *Hz*
+ - Signal *Freq*: 1 *Hz* (5 *Hz* after button pressed)
  - Anti-bouncing routine
 
 ## What we need?
