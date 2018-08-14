@@ -22,6 +22,7 @@ Creates mnemonics to switch between banks (Change To Bank X):
 Only 2 banks need to be used the other 2 are just mirrors for this hardware
 
 ![alt text][1.1]
+
 [1.1]: https://i.imgur.com/dgXCaJz.png
 
  Memory allocation for variables:
