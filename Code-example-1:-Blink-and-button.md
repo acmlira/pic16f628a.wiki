@@ -26,4 +26,4 @@ Work in progress
 
 ## That's it
 
-Go back to [Wiki](https://github.com/acmlira/pic16f628a/wiki/Wiki)
+Go back to [Home](https://github.com/acmlira/pic16f628a/wiki/Home)
