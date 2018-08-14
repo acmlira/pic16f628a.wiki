@@ -21,9 +21,9 @@ Creates mnemonics to switch between banks (Change To Bank X):
 
  Memory allocation for variables:
 
-     cblock		H'000C'
+     cblock	H'000C'
 	   
-	   W_TEMP
+       W_TEMP
        STATUS_TEMP
        
      endc
@@ -36,7 +36,7 @@ Basically we point unconditional deviation addresses for interrupts or reset. Ne
     goto		Start
     
     org			H'0004'												
-    movwf   	W_TEMP 
+    movwf   	        W_TEMP 
     swapf 		STATUS,W 
     ctb0
     movwf 		STATUS_TEMP
