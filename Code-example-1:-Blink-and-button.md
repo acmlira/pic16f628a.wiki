@@ -10,6 +10,12 @@ Basically:
 
 [1.2]: https://imgur.com/gv8TxRD.png
 
+Requirements:
+
+ - Blue signal: 0.5 *Hz*
+ - Red signal: 0.25 *Hz*
+ - Anti-bouncing routine
+
 ## What we need?
 
 We will need two peripherals:
