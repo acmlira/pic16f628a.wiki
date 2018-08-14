@@ -19,8 +19,6 @@ Creates mnemonics to switch between banks (Change To Bank X):
        #define		ctb0	bcf		STATUS, RP0
        #define		ctb1	bsf		STATUS, RP0
 
-[Imgur](https://i.imgur.com/dgXCaJz.png)
-
  Memory allocation for variables:
 
      cblock	H'000C'
