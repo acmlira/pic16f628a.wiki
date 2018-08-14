@@ -56,5 +56,11 @@ Basically we point unconditional deviation addresses for interrupts or reset. Ne
     
     retfie	
 
+We use SWAPF to avoid having an undesirable Z flag
+
+![alt text][1.2]
+
+[1.2]:https://i.imgur.com/xolJ4AK.png
+
 ## That's it
 That way any other project should follow what was exposed. Go back to [Home](https://github.com/acmlira/pic16f628a/wiki/Wiki)
