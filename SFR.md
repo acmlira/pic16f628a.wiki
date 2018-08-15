@@ -2,8 +2,28 @@ At first, you see all information in this page can be found [here](https://githu
 
 ## Special Function Registers
 
-The Special Function Registers can be described in this single image:
+The Special Function Registers can be described in these images:
+
+### Bank 0
 
 ![alt text][1.1]
 
-[1.1]: https://i.imgur.com/TXl11sU.png?1
+[1.1]: https://i.imgur.com/wUqVrX3.png?1
+
+### Bank 1
+
+![alt text][1.2]
+
+[1.2]: https://i.imgur.com/TXl11sU.png?1
+
+### Bank 2
+
+![alt text][1.3]
+
+[1.3]: https://i.imgur.com/UgcpKjB.png?1
+
+### Bank 3
+
+![alt text][1.4]
+
+[1.4]: https://i.imgur.com/5IXnpF7.png?1
