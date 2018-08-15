@@ -1,4 +1,4 @@
-At first, you see all information in this page can be found [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
+At first, all information in this page can be found [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
 
 ## PORTA
 
