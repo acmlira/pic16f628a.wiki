@@ -42,13 +42,15 @@ The Special Function Registers can be described in these images:
 
 [1.7]: https://i.imgur.com/ebW5SWk.png?1
 
+![alt text][1.9]
+
+[1.9]: https://i.imgur.com/W4w2gyi.png?1
+
+
 ![alt text][1.8]
 
 [1.8]: https://i.imgur.com/5UpnFTX.png?1
 
-![alt text][1.9]
-
-[1.9]: https://i.imgur.com/W4w2gyi.png?1
 
 ![alt text][1.10]
 
