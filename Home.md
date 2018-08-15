@@ -15,9 +15,9 @@ Only the boilerplate I use in my projects. [See more ...](https://github.com/acm
 
 Here we have a lot of example projects with explanations about *hardware behavior*. I'll make available the **.HEX files** if you want use this to *debug*:
 
- **Code example 1:** Blink and button, blink LED with different frequencies. [See more ...](https://github.com/acmlira/pic16f628a/wiki/Code-example-1:-Blink-and-button)
- **Code example 2:** Two blink to be button. [See more...](https://github.com/acmlira/pic16f628a/wiki/Code-example-2:-Two-blink-to-be-button)
- **Code example 3:** USART comprehension, send chars to serial viewer (like a lcd for example)
+ - **Code example 1:** Blink and button, blink LED with different frequencies. [See more ...](https://github.com/acmlira/pic16f628a/wiki/Code-example-1:-Blink-and-button)
+ - **Code example 2:** Two blink to be button. [See more...](https://github.com/acmlira/pic16f628a/wiki/Code-example-2:-Two-blink-to-be-button)
+ - **Code example 3:** USART comprehension, send chars to serial viewer (like a lcd for example)
 
 (*work in progress*)
 
