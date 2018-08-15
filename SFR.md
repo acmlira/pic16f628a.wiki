@@ -27,3 +27,17 @@ The Special Function Registers can be described in these images:
 ![alt text][1.4]
 
 [1.4]: https://i.imgur.com/5IXnpF7.png?1
+
+## Control Registers
+
+![alt text][1.5]
+
+[1.5]:https://i.imgur.com/g2TKDcG.png?1
+
+![alt text][1.6]
+
+[1.6]:https://i.imgur.com/JtIINzX.png?1
+
+![alt text][1.7]
+
+[1.7]:https://i.imgur.com/YdxPjdH.png?1
