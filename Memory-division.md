@@ -11,7 +11,7 @@ Here we must pay attention to the addresses of the Reset vector and the Interrup
 
 The memory of our microcontroller is divided into 4 banks, they can be seen in the following image:
 
-![](https://imgur.com/dgXCaJz) 
+![](https://imgur.com/dgXCaJz.png) 
 
-Some registrars can be observed, they will be detailed here.
+Some registers can be observed, they will be detailed here.
 
