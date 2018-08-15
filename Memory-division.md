@@ -3,5 +3,5 @@ At first, you see all information in this page can be found [here](https://githu
 ## Memory organization
 PIC16F628A has a 13-bit program counter capable of addressing an 8K x 14 program memory space.
 
-|  | ![](https://imgur.com/HtBB07K.png) |
+|  | ![](https://imgur.com/Ldhkysg.png) |
 |--|--|
