@@ -36,8 +36,20 @@ The Special Function Registers can be described in these images:
 
 ![alt text][1.6]
 
-[1.6]:https://i.imgur.com/JtIINzX.png?1
+[1.6]: https://i.imgur.com/cXxEvwr.png?1
 
 ![alt text][1.7]
 
-[1.7]:https://i.imgur.com/YdxPjdH.png?1
+[1.7]: https://i.imgur.com/ebW5SWk.png?1
+
+![alt text][1.8]
+
+[1.8]: https://i.imgur.com/5UpnFTX.png?1
+
+![alt text][1.9]
+
+[1.9]: https://i.imgur.com/W4w2gyi.png?1
+
+![alt text][1.10]
+
+[1.10]: https://i.imgur.com/ZK0aXXb.png?1
