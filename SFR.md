@@ -16,13 +16,13 @@ The Special Function Registers can be described in these images:
 
 [1.2]: https://i.imgur.com/TXl11sU.png?1
 
-### Bank 2
+### Bank 2 (mirror)
 
 ![alt text][1.3]
 
 [1.3]: https://i.imgur.com/UgcpKjB.png?1
 
-### Bank 3
+### Bank 3 (mirror)
 
 ![alt text][1.4]
 
