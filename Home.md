@@ -3,9 +3,9 @@ Welcome to the **PIC16F68A repo Wiki**! All information can be found [here](http
 ## You see here...
 
 This wiki compile 3 biggest things:
- - Boilerplate: with you want a quickstart
- - Code examples:  if you want to see some of my algorithms
- - Hardware tips:  it is **extremely important** to know how things works
+ - [Boilerplate](https://github.com/acmlira/pic16f628a/wiki#boilerplate): with you want a quickstart
+ - [Code examples](https://github.com/acmlira/pic16f628a/wiki#code-examples):  if you want to see some of my algorithms
+ - [Hardware tips](https://github.com/acmlira/pic16f628a/wiki#hardware-tips):  it is **extremely important** to know how things works
 
 ## Boilerplate
 
