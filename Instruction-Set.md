@@ -13,7 +13,9 @@ If you don't speak portuguese, all information in this spot can be found compile
 | CLRW | W = B'00000000' | 1 | Z |
 | COMF f,d | Inverte os bits de f | 1 | Z |
 | DECF f,d| d = f - 1 | 1 | Z |
-| DECFSZ | `if((d = f - 1) == 0) {pula uma linha}` |  |  |
+| DECFSZ | `if((d = f - 1) == 0) {
+pula uma linha
+}` |  |  |
 |  |  |  |  |
 
 
