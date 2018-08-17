@@ -1,4 +1,4 @@
-Welcome to the **PIC16F68A repo Wiki**! All information can be found [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
+Welcome to the **PIC16F68A repo Wiki**! All information in this spot can be found [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
 
 ## You see here...
 
