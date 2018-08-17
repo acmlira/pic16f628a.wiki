@@ -1,12 +1,10 @@
-![alt text][1.1]
-
-[1.1]: https://imgur.com/nVndIrt.png
+![Diagrama do circuito](https://i.imgur.com/iJYsCTJ.png?1)
 
 ## O que eu quero?
 
 Basically:
 
-![Diagrama do circuito](https://i.imgur.com/iJYsCTJ.png?1)
+![Gráfico de saída do pino RB6](https://i.imgur.com/mmWNzzt.png?1)
 
 Requirements:
 
