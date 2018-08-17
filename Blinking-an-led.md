@@ -2,13 +2,11 @@
 
 [1.1]: https://imgur.com/nVndIrt.png
 
-## What i want?
+## O que eu quero?
 
 Basically:
 
-![alt text][1.2]
-
-[1.2]: https://imgur.com/gv8TxRD.png
+![Diagrama do circuito](https://i.imgur.com/iJYsCTJ.png?1)
 
 Requirements:
 
