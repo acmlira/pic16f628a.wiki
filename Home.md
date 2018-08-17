@@ -6,4 +6,4 @@ Welcome to the **PIC16F68A repo Wiki**! If you don't speak portuguese, all infor
 
 Praticamente você vai encontrar 4 coisas aqui:
 
-## Instruções
+## 1. Instruções
