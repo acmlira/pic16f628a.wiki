@@ -1,5 +1,5 @@
 # **PIC16F628A Wiki!**
-1. [https://github.com/acmlira/pic16f628a/wiki](Home)
+1. [Home](https://github.com/acmlira/pic16f628a/wiki)
 2. Set de instruções
    - [Comportamentos](https://github.com/acmlira/pic16f628a/wiki/Comportamentos)
    - [Boilerplate](https://github.com/acmlira/pic16f628a/wiki/Boilerplate)
