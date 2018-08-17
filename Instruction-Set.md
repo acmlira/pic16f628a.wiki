@@ -5,9 +5,7 @@ If you don't speak portuguese, all information in this spot can be found compile
 
 ## Tabela de instruções
 | Mnemônico | Descrição | Ciclos de máquina | Flag no **STATUS** |
-|-|-|-|-|
 | ADDWF	f,d | d = W + f | 1 | C, DC, Z |
-|-|-|-|-|
 | ANDWF f,d | d = AND W com f | 1 | Z |
 |-|-|-|-|
 | CLRF f | f = B'00000000' | 1 | Z |
