@@ -1,7 +1,7 @@
-Welcome to the  **PIC16F68A repo Wiki**! If you don't speak portuguese, all information in this spot can be found compiled  [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
+If you don't speak portuguese, all information in this spot can be found compiled  [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
 
-> # Set de instruções
-> _Bem vindo a  **Wiki do repo PIC16F628A**! Todas as informações aqui estão compiladas no datasheet do microcontrolador e podem ser encontradas  [aqui](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf)._
+> # _Set de instruções_
+> _Todas as informações aqui estão compiladas no datasheet do microcontrolador e podem ser encontradas  [aqui](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf)._
 
 ## Tabela de instruções
 | Mnemônico | Descrição | Ciclos de máquina |  |
