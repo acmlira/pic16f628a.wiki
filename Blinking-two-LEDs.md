@@ -1,14 +1,10 @@
-![alt text][1.1]
-
-[1.1]: https://imgur.com/XwIlEfy.png
+![Diagrama do circuito](https://i.imgur.com/q8YUGbQ.png?2)
 
 ## What i want?
 
 Basically:
 
-![alt text][1.2]
-
-[1.2]: https://imgur.com/4J21QOs.png
+![Sinal de saída no pino RB6](https://i.imgur.com/TWL6z5L.png?1)
 
 The push button works like a **stop/start**. Timers don't save the context. Requirements:
 
