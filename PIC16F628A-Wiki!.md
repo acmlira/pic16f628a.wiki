@@ -1,6 +1,6 @@
-Welcome to the **PIC16F68A repo Wiki**! All information in this spot can be found [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
+Welcome to the **PIC16F68A repo Wiki**! If you don't speak portuguese, all information in this spot can be found compiled [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
 
-_Bem vindo a **Wiki do repo PIC16F628A**! Todas as informações aqui podem ser encontradas [aqui](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf)._
+_Bem vindo a **Wiki do repo PIC16F628A**! Todas as informações aqui estão compiladas no datasheet do microcontrolador e podem ser encontradas [aqui](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf)._
 
 ## You see here...
 
