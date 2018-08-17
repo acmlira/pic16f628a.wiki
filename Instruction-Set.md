@@ -15,7 +15,7 @@ If you don't speak portuguese, all information in this spot can be found compile
 | CLRW | W = B'00000000' | 1 | Z |
 |--|--|--|--|
 | COMF f,d | Inverte os bits de f | 1 | Z |
-
+|--|--|--|--|
 
 
 ![](https://i.imgur.com/xolJ4AK.png)
