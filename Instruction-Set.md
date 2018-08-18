@@ -22,5 +22,31 @@ If you don't speak portuguese, all information in this spot can be found compile
 | NOP | Consome 1 ciclo de máquina | 1 | Nenhum |
 | RLF f, d | d = a rotação dos bits de f para esquerda | 1 | C |
 | RRF f, d | d = a rotação dos bits de f para direita | 1 | C |
+| SUBWF f, d | d = f - W | 1 | C, DC, Z |
+| SWAPF f, d | d = nibbles de f trocados (aaaabbbb -> bbbbaaaa)| 1 | Nenhum |
+| XORWF f, d | d = XOR f com W | 1 | Z |
+
+| Mnemônico | Descrição | Ciclos de máquina | Flag no **STATUS** |
+|--|--|--|--|
+| BCF f, b | Limpa bit b do registrador f | 1 | Nenhum |
+| BSF f, b | Seta bit b do registrador f | 1 | Nenhum |
+| BTFSC f, b | if((bit b do registrador f) == 0){pule uma linha} | 1(2) | Nenhum |
+| BTFSS f, b | if((bit b do registrador f) == 1){pule uma linha} | 1(2) | Nenhum |
+
+| Mnemônico | Descrição | Ciclos de máquina | Flag no **STATUS** |
+|--|--|--|--|
+| ADDLW k | W = W + k | 1 | C, DC, Z |
+| ANDLW k | W = AND W com k | 1 | Z |
+| CALL k | Chama uma sub rotina k | 2 | Nenhum |
+| CLRWDT | Limpa a contagem do Watch Dog Timer | 1 | ¬TO, ¬PD |
+| GOTO k | Desvia para endereço de k | 2 | Nenhum |
+| IORLW k | W = OR W com k | 1 | Z |
+| MOVLW k | W = k | 1 | Nenhum |
+| RETFIE | Retorno de interrupção | 2 | Nenhum |
+| RETLW k | Retorna da sub rotina, W = k | 2 | Nenhum |
+| RETURN | Retorno de sub rotina | 2 | Nenhum |
+| SLEEP | Ativa modo de economia de energia | 1 | ¬TO, ¬PD |
+| SUBLW k | W = k - W | 1 | C, DC, Z |
+| XORLW k | W = XOR W com k | 1 | Z |
 
 ![](https://i.imgur.com/xolJ4AK.png)
