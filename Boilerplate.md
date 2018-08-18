@@ -40,13 +40,13 @@ Basicamente são os endereços absolutos para onde as interrupções apontam e p
     org                 H'0000'
     goto                Start
     
-    org                 H'0004'												
+    org                 H'0004'	
     movwf               W_TEMP 
-    swapf               STATUS,W 
+    swapf               STATUS,W
     ctb0
     movwf               STATUS_TEMP
     
-;	  ... Routines ...		
+	  ... Routines ...		
 	    				
     swapf               STATUS_TEMP, W
     movwf               STATUS
