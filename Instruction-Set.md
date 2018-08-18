@@ -3,8 +3,24 @@ If you don't speak portuguese, all information in this spot can be found compile
 > # _Set de instruções_
 > _Todas as informações aqui estão compiladas no datasheet do microcontrolador e podem ser encontradas  [aqui](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf)._
 
-## Tabela de instruções
+## Termos gerais
 
+As seguintes letras compõe as instruções:
+
+
+| Letra | Descrição |
+| -- | -- |
+| f | _Register **f**ile address_, endereço de registrador |
+| W | Registrador de trabalho (acumulador) |
+| b | Bit de registrador de 8-bits |
+| k | Constante, dados literais ou _labels_ | 
+| d | Destino de operação 0 ou W; guarda em W. 1 ou f; guarda em f |
+| ¬TO | Bit de _Time-out_ |
+| ¬PD | Bit de _Power-down_ |
+
+## Tabelas de instruções
+
+Instruções de byte:
 | Mnemônico | Descrição | Ciclos de máquina | Flag no **STATUS** |
 |--|--|--|--|
 | ADDWF	f, d | d = W + f | 1 | C, DC, Z |
@@ -26,6 +42,7 @@ If you don't speak portuguese, all information in this spot can be found compile
 | SWAPF f, d | d = nibbles de f trocados (aaaabbbb -> bbbbaaaa)| 1 | Nenhum |
 | XORWF f, d | d = XOR f com W | 1 | Z |
 
+Instruções de bit:
 | Mnemônico | Descrição | Ciclos de máquina | Flag no **STATUS** |
 |--|--|--|--|
 | BCF f, b | Limpa bit b do registrador f | 1 | Nenhum |
@@ -33,6 +50,7 @@ If you don't speak portuguese, all information in this spot can be found compile
 | BTFSC f, b | if((bit b do registrador f) == 0){pule uma linha} | 1(2) | Nenhum |
 | BTFSS f, b | if((bit b do registrador f) == 1){pule uma linha} | 1(2) | Nenhum |
 
+Instruções de literal
 | Mnemônico | Descrição | Ciclos de máquina | Flag no **STATUS** |
 |--|--|--|--|
 | ADDLW k | W = W + k | 1 | C, DC, Z |
