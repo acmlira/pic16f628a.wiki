@@ -3,4 +3,30 @@ All information can be found [here](https://github.com/acmlira/pic16f628a/blob/m
 > # _Entrada e Saída_
 > _Todas as informações podem ser encontradas no [datasheet](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf)_
 
+![Diagrama dos pinos](https://i.imgur.com/1eyosCn.png?1)
 
+## Tabela de pinos do PORT A
+
+No PORT A, geralmente, os pinos RA6 e RA7 são destinados a conexão com o cristal oscilador, de resto, além de entrada e saída digital:
+
+| Pino | Descrição |
+|--|--|
+| RA0/A0 | Entrada inversora do primeiro comparador interno |
+| RA1/A1 | Entrada inversora do segundo comparador interno |
+| RA2/A2/V | Entrada não-inversora do primeiro comparador e saída de tensão de referência interna programável |
+| RA3/A3/C1 | Entrada não-inversora do segundo comparador e saída do primeiro comparador|
+| RA4/T0/C2 | Entrada de incremento do Timer 0 e saída do segundo comparador |
+| RA5/MCLR | Master clear ativo em nível LOW. Provoca um reset no processador |
+
+## Tabela de pinos do PORT B
+
+No PORT B temos muitos periféricos:
+
+| Pino | Descrição |
+|--|--|
+| RB0 |  |
+| RB1 |  |
+| RB2 |  |
+| RB3 |  |
+| RB4 |  |
+| RB5 |  |
