@@ -9,7 +9,7 @@
 
 Requirements:
 
- - O sinal inicial deve ser 1_Hz_
+ - O sinal inicial deve ser 0.5 _Hz_
  - Anti-bouncing routine
 
 ## What we need?
