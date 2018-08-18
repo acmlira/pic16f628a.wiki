@@ -11,11 +11,11 @@ No PORT A, geralmente, os pinos RA6 e RA7 são destinados a conexão com o crist
 
 | Pino | Descrição |
 |--|--|
-| RA0/A0 | Entrada inversora do primeiro comparador interno |
-| RA1/A1 | Entrada inversora do segundo comparador interno |
-| RA2/A2/V | Entrada não-inversora do primeiro comparador e saída de tensão de referência interna programável |
-| RA3/A3/C1 | Entrada não-inversora do segundo comparador e saída do primeiro comparador|
-| RA4/T0/C2 | Entrada de incremento do Timer 0 e saída do segundo comparador |
+| RA0/AN0 | Entrada inversora do primeiro comparador interno |
+| RA1/AN1 | Entrada inversora do segundo comparador interno |
+| RA2/AN2/Vref | Entrada não-inversora do primeiro comparador e saída de tensão de referência interna programável |
+| RA3/AN3/CMP1 | Entrada não-inversora do segundo comparador e saída do primeiro comparador|
+| RA4/T0/CMP2 | Entrada de incremento do Timer 0 e saída do segundo comparador |
 | RA5/MCLR | Master clear ativo em nível LOW. Provoca um reset no processador |
 
 ## Tabela de pinos do PORT B
