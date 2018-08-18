@@ -37,8 +37,8 @@ Instruções de byte:
 | MOVF f, d | d = f | 1 | Z |
 | MOVWF | F = W | 1 | Nenhum |
 | NOP | Consome 1 ciclo de máquina | 1 | Nenhum |
-| RLF f, d | d = a rotação dos bits de f para esquerda | 1 | C |
-| RRF f, d | d = a rotação dos bits de f para direita | 1 | C |
+| RLF f, d | d = a rotação dos bits do _carry_ de f para esquerda | 1 | C |
+| RRF f, d | d = a rotação dos bits do _carry_ e de f para direita | 1 | C |
 | SUBWF f, d | d = f - W | 1 | C, DC, Z |
 | SWAPF f, d | d = nibbles de f trocados (aaaabbbb -> bbbbaaaa)| 1 | Nenhum |
 | XORWF f, d | d = XOR f com W | 1 | Z |
