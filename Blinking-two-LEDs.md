@@ -1,32 +1,20 @@
+> # _Piscando dois LEDs_
+> _Praticamente um "Hello World!" 2_
+
 ![Diagrama do circuito](https://i.imgur.com/q8YUGbQ.png?2)
 
-## What i want?
+## O que nós queremos?
 
-Basically:
+Veja:
 
 ![Sinal de saída no pino RB6](https://i.imgur.com/TWL6z5L.png?1)
 
-The push button works like a **stop/start**. Timers don't save the context. Requirements:
+O botão deve trabalhar como um **on/off**. Os timers não devem salvar o contexto antes do evento. Requisitos:
 
- - Blue signal: 0.5 *Hz*
- - Red signal: 0.25 *Hz*
- - Anti-bouncing routine
+ - Sinal azul: 0.5 *Hz*
+ - Sinal vermelho: 0.25 *Hz*
+ - Usar interrupção externa, e dos timers 0 e 1
 
-## What we need?
-
-We will need three peripherals:
- 1. Timer 0 interruption
- 2. Timer 1 interruption
- 3. External interruption
-
-## Code Implementation Highlights
+## Código (HIGHLIGHTS)
 
 Work in progress...
-
-## Hardware behavior
-
-Work in progress
-
-## That's it
-
-Go back to [Home](https://github.com/acmlira/pic16f628a/wiki/Home)
