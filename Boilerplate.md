@@ -3,7 +3,7 @@ The most important things about **boilerplate.asm**
 > # _Boilerplate (padrão)_
 > _As coisas mais importantes sobre o **boilerplate.asm**_
 
-## A primeira parte: **cabeçalho**
+## A primeira parte: _cabeçalho_
 
 Usando o **MPLAB** para construir nossos projetos
 
