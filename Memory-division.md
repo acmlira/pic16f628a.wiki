@@ -1,17 +1,19 @@
-At first, you see all information in this page can be found [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
+All information can be found [here](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf)
 
-## Program Memory organization
-PIC16F628A has a 13-bit program counter capable of addressing an 8K x 14 program memory space. Program memory map and stack:
+> # _Entrada e Saída_
+> _Todas as informações podem ser encontradas no [datasheet](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf)_
+
+## Memória de programa
+PIC16F628A tem um contador de programa (**PC**) de 13-bit e é capaz de endereçar um espaço de memória de 8K x 14. O diagrama a seguir contém o mapa de memória e a pilha do contador de programa:
 
 ![](https://imgur.com/Ldhkysg.png) 
 
-Here we must pay attention to the addresses of the Reset vector and the Interrupt vector.
+**Observação**: aqui prestamos atenção nos vetores de Reset e de Interrupção
 
-## Data Memory organization
+## Memória de dados
 
-The memory of our microcontroller is divided into 4 banks, they can be seen in the following image:
+A memória deste microcontrolador, é divida em 4 bancos:
 
 ![](https://imgur.com/dgXCaJz.png) 
 
-Some registers can be observed, they will be detailed here.
-
+**Observação**: apenas 2 bancos são utilizados (0 e 1) os outros dois são apenas espelhamentos
