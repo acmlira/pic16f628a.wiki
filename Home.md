@@ -18,4 +18,4 @@ Aqui você pode encontrar diversos detalhes sobre [divisão de memória](https:/
 
 - [Piscando um LED](https://github.com/acmlira/pic16f628a/wiki/Blinking-an-LED): um programa bem básico sobre como piscar um LED em uma frequência fixa que pode ser alterada com a interrupção externa
 - [Piscando dois LEDs](https://github.com/acmlira/pic16f628a/wiki/Blinking-two-LEDs): aqui dois LEDs piscam com frequências diferentes e param ter estado lógico (LOW) ao pressionar um botão
-- [Comunicação USART](https://github.com/acmlira/pic16f628a/wiki/USART-communication): um exemplo que trabalha todo o módulo serial do micro.
+- [Comunicação USART](https://github.com/acmlira/pic16f628a/wiki/USART-communication): um exemplo que trabalha todo o módulo serial do micro
