@@ -5,13 +5,11 @@
 
 ## O que eu quero?
 
-Basically:
-
 ![Gráfico de saída do pino RB6](https://i.imgur.com/mmWNzzt.png?1)
 
 Requirements:
 
- - Signal *Freq*: 1 *Hz* (5 *Hz* after button pressed)
+ - O sinal inicial deve ser 1_Hz_
  - Anti-bouncing routine
 
 ## What we need?
