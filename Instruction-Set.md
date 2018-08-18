@@ -69,5 +69,3 @@ Instruções de literal:
 | SLEEP | Ativa modo de economia de energia | 1 | ¬TO, ¬PD |
 | SUBLW k | W = k - W | 1 | C, DC, Z |
 | XORLW k | W = XOR W com k | 1 | Z |
-
-![](https://i.imgur.com/xolJ4AK.png)
