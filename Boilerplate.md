@@ -46,7 +46,7 @@ Basicamente são os endereços absolutos para onde as interrupções apontam e p
     ctb0
     movwf               STATUS_TEMP
     
-	  ... Routines ...		
+	  ... Interrupt routines ...		
 	    				
     swapf               STATUS_TEMP, W
     movwf               STATUS
