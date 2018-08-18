@@ -12,7 +12,7 @@ Aqui você vai encontrar detalhes sobre o [_set_ de instruções](https://github
 
 ## 2. Hardware
 
-Aqui você pode encontrar diversos detalhes sobre a [divisão de memória](https://github.com/acmlira/pic16f628a/wiki/Memory-division) do nosso micro. Os registradores de função especial ([SFR](https://github.com/acmlira/pic16f628a/wiki/SFR)) e as portas ([I/O](https://github.com/acmlira/pic16f628a/wiki/In-and-Out)) de entrada e saída. Além disso tu pode consultar o [datasheet](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf).
+Aqui você pode encontrar diversos detalhes sobre a [divisão de memória](https://github.com/acmlira/pic16f628a/wiki/Memory-division) do nosso micro. Os registradores de função especial ([SFR](https://github.com/acmlira/pic16f628a/wiki/SFR)) e as portas ([I/O](https://github.com/acmlira/pic16f628a/wiki/In-and-Out)) de entrada e saída. Além disso tu pode consultar o [datasheet](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf) para entender o funcionamento dos periféricos.
 
 ## 3. Códigos de exemplo
 
