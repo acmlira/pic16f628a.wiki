@@ -13,6 +13,6 @@ Requirements:
  - Ao pressionar o botão a frequência deve ser elevada
  - Devem ser usadas as interrupções _externa_ e do _timer 0_
 
-## Código (HIGHLIGHTS)
+## Código
 
-Work in progress...
+Veja o código [aqui](https://github.com/acmlira/pic16f628a/blob/master/Examples/Blinking%20an%20LED/blinking_an_led.asm)
