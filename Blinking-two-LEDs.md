@@ -15,6 +15,6 @@ O botão deve trabalhar como um **on/off**. Os timers não devem salvar o contex
  - Sinal vermelho: 0.25 *Hz*
  - Usar interrupção externa, e dos timers 0 e 1
 
-## Código (HIGHLIGHTS)
+## Código
 
 Veja o código [aqui](https://github.com/acmlira/pic16f628a/blob/master/Examples/Blinking%20two%20LEDs/blinking_two_leds.asm)
