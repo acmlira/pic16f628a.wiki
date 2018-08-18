@@ -1,42 +1,45 @@
 The most important things about **boilerplate.asm**
 
-## At the first: Header
- 
-This section is optional, but it depends on your IDE. In MPLAB, for example, these lines are very important:
+> # _Boilerplate (padrão)_
+> _As coisas mais importantes sobre o **boilerplate.asm**_
 
-    list			p=16f628a
+## A primeira parte: **cabeçalho**
+
+Usando o **MPLAB** para construir nossos projetos
+
+    list	        p=16f628a
     #include		<p16f628a.inc>
-	__config		_XT_OSC & _WDT_OFF & _PWRTE_ON & _MCLRE_ON & _BOREN_OFF & _LVP_OFF & _CPD_OFF & _CP_OFF
+    __config	        _XT_OSC & _WDT_OFF & _PWRTE_ON & _MCLRE_ON & _BOREN_OFF & _LVP_OFF & _CPD_OFF & _CP_OFF
 
-The *__config* statement influences the rest of the code, this mnemonic configuration contained in *[p16f628a.inc](https://github.com/acmlira/pic16f628a/blob/master/p16f628a.inc)* disables R7, R6, and R5:
-- R7 e R6: input of Crystal
-- R5: input of MCLR (Reset)
+A diretiva *__config* influência todo o resto do código, no *[p16f628a.inc](https://github.com/acmlira/pic16f628a/blob/master/p16f628a.inc)* pode ser visto em detalhes que no nosso boilerplate desabilitam RA7, RA6, and RA5:
+- RA7 e RA6: entrada do oscilador
+- RA5: entrada do MCLR (**M**aster **Cl**ea**r** ou só Reset)
 
-## Working with memory
+## Trabalhando com a memória
 
-Creates mnemonics to switch between banks (Change To Bank X):
+Cria mnemônicos para mudar entre bancos de registradores (**c**hange **t**o **b**ank X):
 
        #define		ctb0	bcf		STATUS, RP0
        #define		ctb1	bsf		STATUS, RP0
 
-Only 2 banks need to be used the other 2 are just mirrors for this hardware
+Apenas 2 bancos são utilizados no PIC16F628A, os outros 2 possuem apenas registradores espelhados, [veja mais... ](https://github.com/acmlira/pic16f628a/wiki/Memory-division)
 
-![alt text][1.1]
+![alt text](https://i.imgur.com/dgXCaJz.png)
 
-[1.1]: https://i.imgur.com/dgXCaJz.png
+Alocando variáveis na memória através das diretivas:
 
- Memory allocation for variables:
-
-     cblock	H'000C'
+     cblock	H'0070'
 	   
        W_TEMP
        STATUS_TEMP
        
      endc
 
-## Vectors
+**Observação:** H'0070' é o primeiro endereço para se trabalhar como variável
 
-Basically we point unconditional deviation addresses for interrupts or reset. Next we use the context saving routines available in the component *datasheet*
+## Vetores
+
+Basicamente são os endereços absolutos para onde as interrupções apontam e para onde o programa é iniciado após o reset. O código a seguir está no **datasheet**:
 
     org                 H'0000'
     goto                Start
@@ -47,7 +50,7 @@ Basically we point unconditional deviation addresses for interrupts or reset. Ne
     ctb0
     movwf               STATUS_TEMP
     
-	  ... Routines ...		
+;	  ... Routines ...		
 	    				
     swapf               STATUS_TEMP, W
     movwf               STATUS
@@ -56,10 +59,6 @@ Basically we point unconditional deviation addresses for interrupts or reset. Ne
     
     retfie	
 
-We use SWAPF to avoid having an undesirable Z flag
+**Observação:** o _swapf_ preserva o processador da flag Z no STATUS
 
-![alt text][1.2]
-
-[1.2]:https://i.imgur.com/xolJ4AK.png
-
-
+![alt text](https://i.imgur.com/xolJ4AK.png)
