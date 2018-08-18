@@ -10,22 +10,10 @@
 Requirements:
 
  - O sinal inicial deve ser 0.5 _Hz_
- - Anti-bouncing routine
+ - Devem ser usadas as interrupções _externa_ e do _timer 0_
 
 ## What we need?
 
-We will need two peripherals:
- 1. Timer 0 interruption
- 2. External interruption
-
-## Code implementation (HIGHLIGHTS)
+## Código (HIGHLIGHTS)
 
 Work in progress...
-
-## Hardware behavior
-
-Work in progress
-
-## That's it
-
-Go back to [Home](https://github.com/acmlira/pic16f628a/wiki/Home)
