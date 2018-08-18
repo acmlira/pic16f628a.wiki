@@ -21,6 +21,7 @@ As seguintes letras compõe as instruções:
 ## Tabelas de instruções
 
 Instruções de byte:
+
 | Mnemônico | Descrição | Ciclos de máquina | Flag no **STATUS** |
 |--|--|--|--|
 | ADDWF	f, d | d = W + f | 1 | C, DC, Z |
@@ -43,6 +44,7 @@ Instruções de byte:
 | XORWF f, d | d = XOR f com W | 1 | Z |
 
 Instruções de bit:
+
 | Mnemônico | Descrição | Ciclos de máquina | Flag no **STATUS** |
 |--|--|--|--|
 | BCF f, b | Limpa bit b do registrador f | 1 | Nenhum |
@@ -50,7 +52,8 @@ Instruções de bit:
 | BTFSC f, b | if((bit b do registrador f) == 0){pule uma linha} | 1(2) | Nenhum |
 | BTFSS f, b | if((bit b do registrador f) == 1){pule uma linha} | 1(2) | Nenhum |
 
-Instruções de literal
+Instruções de literal:
+
 | Mnemônico | Descrição | Ciclos de máquina | Flag no **STATUS** |
 |--|--|--|--|
 | ADDLW k | W = W + k | 1 | C, DC, Z |
