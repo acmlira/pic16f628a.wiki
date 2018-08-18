@@ -17,6 +17,6 @@ o terminal deve responder:
 
 `$ abc`
 
-## Código (HIGHLIGHTS)
+## Código 
 
-Work in progress...
+Veja o código [aqui](https://github.com/acmlira/pic16f628a/blob/master/Examples/USART%20communication/usart_communication.asm)
