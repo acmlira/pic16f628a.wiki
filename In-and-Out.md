@@ -20,13 +20,17 @@ No PORT A, geralmente, os pinos RA6 e RA7 são destinados a conexão com o crist
 
 ## Tabela de pinos do PORT B
 
-No PORT B temos muitos periféricos:
+No PORT B temos muitos periféricos e _pull-up_ interno programável:
 
 | Pino | Descrição |
 |--|--|
-| RB0 |  |
-| RB1 |  |
-| RB2 |  |
-| RB3 |  |
-| RB4 |  |
-| RB5 |  |
+| RB0/INT | Entrada para interrupção exterma |
+| RB1/RX/DT | Recepção para comunicação USART, via de dados para USART |
+| RB2/TX/CK | Transmissão ou via de clock para USART |
+| RB3/CCP1 | Módulo de Captura, Comparação e PWM |
+| RB4/PGM | Entrada para programação em baixa tensão |
+| RB5 | " |
+| RB6/T1OSO/T1CKI/PGC | Saída para cristal externo para o Timer 1, entrada externa para incremento do Timer 1 |
+| RB7/T1OSI/PGD | Saída para cristal externo para o Timer 1 |
+
+**Observação**: RB4-7 são entradas para interrupção por mudança de estado
