@@ -13,7 +13,7 @@ Usando o **MPLAB** para construir nossos projetos
 
 A diretiva *__config* influência todo o resto do código, no *[p16f628a.inc](https://github.com/acmlira/pic16f628a/blob/master/p16f628a.inc)* pode ser visto em detalhes que no nosso boilerplate desabilitam RA7, RA6, and RA5:
 - RA7 e RA6: entrada do oscilador
-- RA5: entrada do MCLR (**M**aster **Cl**ea**r** ou só Reset)
+- RA5: entrada do MCLR (**M**aster **CL**ea**R** ou só Reset)
 
 ## Trabalhando com a memória
 
