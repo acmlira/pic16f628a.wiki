@@ -10,6 +10,7 @@
 Requirements:
 
  - O sinal inicial deve ser 0.5 _Hz_
+ - Ao pressionar o botão a frequência deve ser elevada
  - Devem ser usadas as interrupções _externa_ e do _timer 0_
 
 ## Código (HIGHLIGHTS)
