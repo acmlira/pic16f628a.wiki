@@ -22,8 +22,7 @@ Cria mnemônicos para mudar entre bancos de registradores (**c**hange **t**o **b
        #define		ctb0	bcf		STATUS, RP0
        #define		ctb1	bsf		STATUS, RP0
 
-Apenas 2 bancos são utilizados no PIC16F628A, os outros 2 possuem apenas registradores espelhados, [veja mais... ](https://github.com/acmlira/pic16f628a/wiki/Memory-division)
-Alocando variáveis na memória através das diretivas:
+Apenas 2 bancos são utilizados no PIC16F628A, os outros 2 possuem apenas registradores espelhados, [veja mais](https://github.com/acmlira/pic16f628a/wiki/Memory-division). Alocando variáveis na memória através das diretivas:
 
      cblock	H'0070'
 	   
