@@ -1,4 +1,5 @@
 > # _Piscando um LED_
+> _Praticamente um "Hello World!"_
 
 ![Diagrama do circuito](https://i.imgur.com/iJYsCTJ.png?1)
 
