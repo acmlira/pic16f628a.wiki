@@ -11,3 +11,4 @@
    - [Piscando um LED](https://github.com/acmlira/pic16f628a/wiki/Blinking-an-LED)
    - [Piscando dois LEDs](https://github.com/acmlira/pic16f628a/wiki/Blinking-two-LEDs)
    - [Comunicação USART](https://github.com/acmlira/pic16f628a/wiki/USART-communication)
+   - Periféricos ([datasheet](https://github.com/acmlira/pic16f628a/blob/master/PIC16F628A.pdf))
